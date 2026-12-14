@@ -6,7 +6,7 @@ using UnityEngine;
 public class TeleportAnchorReveal : MonoBehaviour
 {
     [SerializeField] private Transform _player; 
-    [SerializeField] private GameObject _anchor; // 표시·숨김 대상 텔레포트 앵커
+    [SerializeField] private GameObject _anchor; // 표시/숨김 대상 텔레포트 앵커
     [SerializeField] private float _revealRadius = 1.5f; // 앵커 표시 반경
 
     private void Update()
