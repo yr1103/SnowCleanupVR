@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.Serialization;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
@@ -12,7 +11,6 @@ public class SnowPile : MonoBehaviour
     [SerializeField] private XRSimpleInteractable _interactable;
     [SerializeField] private Renderer _targetRenderer;
     [SerializeField] private Color _hoverColor = Color.yellow;
-    [FormerlySerializedAs("_snowLoadPrefab")]
     [SerializeField] private XRGrabInteractable _snowBallPrefab;
     [SerializeField] private Transform _spawnParent; // 런타임 생성 눈덩이를 모아둘 부모
 

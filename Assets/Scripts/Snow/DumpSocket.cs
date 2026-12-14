@@ -10,8 +10,7 @@ public class DumpSocket : MonoBehaviour
 {
     [SerializeField] private XRSocketInteractor _socket;
 
-    /// <summary>눈덩이 하차 시 해당 눈 양과 함께 발행</summary>
-    public event Action<int> SnowDumped;
+    public event Action<int> SnowDumped; // 눈덩이 하차 시 해당 눈 양과 함께 발행
 
     private void OnEnable()
     {
@@ -35,10 +34,7 @@ public class DumpSocket : MonoBehaviour
 
     private void OnSelectEntered(SelectEnterEventArgs args)
     {
-        if (!args.interactableObject.transform.TryGetComponent(out SnowLoad snowLoad))
-        {
-            return;
-        }
+        SnowLoad snowLoad = args.interactableObject.transform.GetComponent<SnowLoad>();
 
         SnowDumped?.Invoke(snowLoad.Amount);
 

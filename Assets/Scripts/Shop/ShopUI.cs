@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// 상점 버튼 구매 처리. 골드 부족·구매 완료 품목은 버튼 비활성
+/// 상점 버튼 구매 처리. 골드 부족/구매 완료 품목은 버튼 비활성
 /// </summary>
 public class ShopUI : MonoBehaviour
 {
@@ -35,8 +35,7 @@ public class ShopUI : MonoBehaviour
     [SerializeField] private ShopEntry _cart;
     [SerializeField] private ShopEntry _teleport;
 
-    /// <summary>구매 성공 시 구매한 품목과 함께 발행. 품목 지급은 구독자 담당</summary>
-    public event Action<ShopItemType> ItemPurchased;
+    public event Action<ShopItemType> ItemPurchased; // 구매 성공 시 품목과 함께 발행. 지급은 구독자 담당
 
     private void OnEnable()
     {
