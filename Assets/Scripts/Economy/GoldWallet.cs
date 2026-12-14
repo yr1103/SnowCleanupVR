@@ -25,6 +25,21 @@ public class GoldWallet : MonoBehaviour
         _dumpSocket.SnowDumped -= OnSnowDumped;
     }
 
+    /// <summary>보유 골드가 가격 이상이면 차감 후 GoldChanged 발행</summary>
+    /// <param name="price">차감할 골드</param>
+    /// <returns>차감 성공 여부. 골드 부족 시 false이며 보유 골드는 변경되지 않음</returns>
+    public bool TrySpend(int price)
+    {
+        if (Gold < price)
+        {
+            return false;
+        }
+
+        Gold -= price;
+        GoldChanged?.Invoke(Gold);
+        return true;
+    }
+
     private void OnSnowDumped(int amount)
     {
         Gold += amount * _goldPerSnow;

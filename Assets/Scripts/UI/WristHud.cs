@@ -6,10 +6,8 @@ using UnityEngine;
 /// </summary>
 public class WristHud : MonoBehaviour
 {
-    private const string GOLD_FORMAT = "Gold {0}";
-
     [SerializeField] private GoldWallet _goldWallet;
-    [SerializeField] private TMP_Text _goldText;
+    [SerializeField] private TextMeshProUGUI _goldText;
 
     private void OnEnable()
     {
@@ -28,6 +26,6 @@ public class WristHud : MonoBehaviour
 
     private void OnGoldChanged(int gold)
     {
-        _goldText.text = string.Format(GOLD_FORMAT, gold);
+        _goldText.text = $"Gold {gold}";
     }
 }
