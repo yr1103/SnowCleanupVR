@@ -13,8 +13,7 @@ public class ColdVignette : MonoBehaviour, ITunnelingVignetteProvider
     [SerializeField] private GameFlow _gameFlow;
     [SerializeField] private float _startTemperature = 50f; // 비네팅 시작 체온
     [SerializeField] private float _minAperture = 0.3f; // 체온 0 기준
-
-    private readonly VignetteParameters _parameters = new VignetteParameters();
+    [SerializeField] private VignetteParameters _parameters = new VignetteParameters(); // apertureSize는 체온으로 런타임 갱신
 
     public VignetteParameters vignetteParameters => _parameters;
 

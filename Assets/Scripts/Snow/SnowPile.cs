@@ -10,7 +10,7 @@ public class SnowPile : MonoBehaviour
 {
     [SerializeField] private XRSimpleInteractable _interactable;
     [SerializeField] private Renderer _targetRenderer;
-    [SerializeField] private Color _hoverColor = Color.yellow;
+    [SerializeField] private Color _hoverColor = Color.cornflowerBlue;
     [SerializeField] private XRGrabInteractable _snowBallPrefab;
     [SerializeField] private Transform _spawnParent; // 런타임 생성 눈덩이를 모아둘 부모
 
