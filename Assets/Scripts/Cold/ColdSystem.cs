@@ -26,7 +26,7 @@ public class ColdSystem : MonoBehaviour
 
     private void Update()
     {
-        if (_gameFlow.IsEnded)
+        if (!_gameFlow.IsStarted || _gameFlow.IsEnded)
         {
             return;
         }
