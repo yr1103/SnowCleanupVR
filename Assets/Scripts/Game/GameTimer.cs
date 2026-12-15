@@ -20,7 +20,10 @@ public class GameTimer : MonoBehaviour
         _remainingSeconds = _timeLimitSeconds;
     }
 
-    private void Start()
+    /// <summary>
+    /// 제한 시간 감소 시작. 중복 호출 방지는 GameFlow.StartGame 담당
+    /// </summary>
+    public void StartCountDown()
     {
         StartCoroutine(CountDown());
     }

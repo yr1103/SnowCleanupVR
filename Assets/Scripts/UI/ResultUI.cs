@@ -43,8 +43,8 @@ public class ResultUI : MonoBehaviour
 
     private void OnGameEnded()
     {
-        _snowText.text = $"Snow {_snowScore.TotalSnow}";
-        _goldText.text = $"Gold {_goldWallet.Gold}";
+        _snowText.text = $"치운 눈 {_snowScore.TotalSnow}";
+        _goldText.text = $"골드 {_goldWallet.Gold}";
 
         PlaceInFrontOfViewer();
         _panel.SetActive(true);
