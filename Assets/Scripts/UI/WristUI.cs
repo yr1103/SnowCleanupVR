@@ -36,16 +36,16 @@ public class WristUI : MonoBehaviour
 
     private void OnGoldChanged(int gold)
     {
-        _goldText.text = $"Gold {gold}";
+        _goldText.text = $"골드 {gold}";
     }
 
     private void OnTimeChanged(int seconds)
     {
-        _timeText.text = $"Time {seconds / 60}:{seconds % 60:00}";
+        _timeText.text = $"시간 {seconds / 60}:{seconds % 60:00}";
     }
 
     private void OnTemperatureChanged(float temperature)
     {
-        _temperatureText.text = $"Temp {(int)temperature}";
+        _temperatureText.text = $"체온 {(int)temperature}";
     }
 }

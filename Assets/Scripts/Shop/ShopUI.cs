@@ -12,6 +12,7 @@ public class ShopUI : MonoBehaviour
     private class ShopEntry
     {
         [SerializeField] private ShopItemType _type;
+        [SerializeField] private string _displayName; // 가격 텍스트에 표시할 품목명
         [SerializeField] private int _price;
         [SerializeField] private Button _button;
         [SerializeField] private TextMeshProUGUI _priceText;
@@ -19,6 +20,7 @@ public class ShopUI : MonoBehaviour
         [NonSerialized] private bool _isPurchased; // 런타임 전용 구매 여부
 
         public ShopItemType Type => _type;
+        public string DisplayName => _displayName;
         public int Price => _price;
         public Button Button => _button;
         public TextMeshProUGUI PriceText => _priceText;
@@ -123,6 +125,6 @@ public class ShopUI : MonoBehaviour
 
     private void ShowPrice(ShopEntry entry)
     {
-        entry.PriceText.text = $"{entry.Type} {entry.Price}G";
+        entry.PriceText.text = $"{entry.DisplayName} {entry.Price}G";
     }
 }
