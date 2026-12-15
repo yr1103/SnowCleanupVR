@@ -4446,6 +4446,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2145431497}
     m_Modifications:
+    - target: {fileID: 1261343010783086775, guid: 90223ff0e71eec2429c7f4a0b48e8641, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3556424400463790890, guid: 90223ff0e71eec2429c7f4a0b48e8641, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5422142160546659511, guid: 90223ff0e71eec2429c7f4a0b48e8641, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 6524572781524766125, guid: 90223ff0e71eec2429c7f4a0b48e8641, type: 3}
       propertyPath: m_Name
       value: Shovel
@@ -6025,6 +6037,22 @@ PrefabInstance:
     - target: {fileID: 1717954561962503726, guid: 82fe80ce1ba2a364b817306406cf5291, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3074471628601745017, guid: 82fe80ce1ba2a364b817306406cf5291, type: 3}
+      propertyPath: m_RaycastMask.m_Bits
+      value: 2147483809
+      objectReference: {fileID: 0}
+    - target: {fileID: 4053579577978487484, guid: 82fe80ce1ba2a364b817306406cf5291, type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 193
+      objectReference: {fileID: 0}
+    - target: {fileID: 5456733348963664102, guid: 82fe80ce1ba2a364b817306406cf5291, type: 3}
+      propertyPath: m_RaycastMask.m_Bits
+      value: 2147483809
+      objectReference: {fileID: 0}
+    - target: {fileID: 6436123941575367715, guid: 82fe80ce1ba2a364b817306406cf5291, type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 193
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

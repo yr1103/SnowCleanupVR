@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 1081256993768577726}
   - component: {fileID: 7889650476098133424}
   - component: {fileID: 4648448723183952472}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: SnowBall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
