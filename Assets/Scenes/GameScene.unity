@@ -610,7 +610,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45bd5627c57677c44825582db21c3943, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameTimer
-  _timeLimitSeconds: 30
+  _timeLimitSeconds: 300
 --- !u!4 &193529087
 Transform:
   m_ObjectHideFlags: 0
