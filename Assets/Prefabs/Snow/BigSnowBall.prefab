@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1081256993768577726, guid: f23f3f221e3484741b23f3dde92d3f62, type: 3}
+      propertyPath: m_FarAttachMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4648448723183952472, guid: f23f3f221e3484741b23f3dde92d3f62, type: 3}
       propertyPath: m_Enabled
       value: 0
